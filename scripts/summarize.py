@@ -66,9 +66,10 @@ def publish():
 В [обзоре](results/datasets_overview.csv) семь наборов. Исследованы {len(pages)} страниц YAT-19,
 240 Digital Peter, 60 School Notebooks RU, 200 фрагментов Russian OCR Small и 100 страниц
 Russian Old Orthography OCR. HWR200 и IDP-forms рассмотрены по публикациям.
-Отчёт: [DOCX](report/report.docx), [PDF](report/report.pdf). Методика и команды: [README](README.md).
-Защита: [PPTX](report/defense.pptx), [PDF](report/defense.pdf). Рабочий каталог `russian-ocr-preprocessing-analysis`.
-Репозиторий готов локально. GitHub CLI отсутствует, публичного URL нет. В team.yaml требуются данные команды и подтверждённый вклад.
+Методика и команды: [README](README.md). Отчёт и презентация собираются локально по
+[REPORT.md](REPORT.md) и в публичный репозиторий не входят.
+Репозиторий: <https://github.com/LeSqew/russian-ocr-preprocessing-analysis>.
+Шаблон сведений команды: `report/team.example.yaml`; личный `report/team.yaml` исключён из Git.
 
 {rows}
 

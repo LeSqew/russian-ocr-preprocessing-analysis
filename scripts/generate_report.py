@@ -86,7 +86,10 @@ class Report:
             raise ValueError("Нарушено разбиение по сериям Peter")
         if not draft:
             self.load_results()
-        self.team = yaml.safe_load((REPORT / "team.yaml").read_text("utf8"))
+        team_file = REPORT / "team.yaml"
+        if not team_file.exists():
+            team_file = REPORT / "team.example.yaml"
+        self.team = yaml.safe_load(team_file.read_text("utf8"))
         self.students = list(zip(*(self.team[k] for k in
                                    ["members", "student_record_numbers", "contributions"]), strict=True))
         if len(self.students) not in (2, 3):

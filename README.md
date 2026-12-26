@@ -65,7 +65,7 @@ python -m scripts.predict scans.zip --method auto --pages names.txt --resume --v
 
 ## Материалы
 
-`src/` — обработка, признаки, детектор и оценка; `scripts/` — команды; `tests/` — тесты; `data/manifests/` и `data/splits/` — перечни страниц; `results/` — сводки и графики. [Отчёт PDF](report/report.pdf) · [DOCX](report/report.docx) · [Презентация](report/defense.pptx) · [Инструкция по оформлению](REPORT.md) · [Статистика](results/datasets_statistics.csv) · [Все метрики](results/metrics.csv) · [Ошибки](results/error_analysis.csv).
+`src/` — обработка, признаки, детектор и оценка; `scripts/` — команды; `tests/` — тесты; `data/manifests/` и `data/splits/` — перечни страниц; `results/` — сводки и графики. [Инструкция по сборке отчёта](REPORT.md) · [Статистика](results/datasets_statistics.csv) · [Все метрики](results/metrics.csv) · [Ошибки](results/error_analysis.csv). Готовые отчёт и презентация в публичный репозиторий не входят: они собираются локально и исключены из Git вместе с персональными данными.
 
 Локальные примеры и контактные листы создаёт `python -m scripts.analyze_errors`. Ограничения прав на исходные сканы учтены исключением каталога `examples/` из Git. [Описание рисунков](FIGURES.md).
 
@@ -77,13 +77,9 @@ python -m scripts.predict scans.zip --method auto --pages names.txt --resume --v
 
 ### Публикация
 
-В поставке оставлены пустые персональные поля. Перед публичным размещением убедитесь, что в `report/team.yaml` и в документах по-прежнему нет приватных данных. Для нового репозитория после установки GitHub CLI:
+Публичный репозиторий: <https://github.com/LeSqew/russian-ocr-preprocessing-analysis>.
 
-```bash
-gh auth login
-gh auth status
-gh repo create russian-ocr-preprocessing-analysis --public --source=. --remote=origin --push
-```
+В публикуемую часть не входят документы отчёта и презентации и персональные данные: `report/report.docx`, `report/report.pdf`, `report/defense.pptx`, `report/defense.pdf`, `report/team.yaml` исключены в `.gitignore`. Шаблон сведений команды — `report/team.example.yaml`; для локальной сборки скопируйте его в `report/team.yaml` и заполните. Перед публикацией убедитесь, что личные сведения не попали в коммиты и документы.
 
 ## Результаты измерений
 

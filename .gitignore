@@ -15,3 +15,10 @@ data/cache/
 examples/
 private/
 *.tmp
+
+# Отчёт и презентация: личные данные и готовые документы не публикуются
+report/report.docx
+report/report.pdf
+report/defense.pptx
+report/defense.pdf
+report/team.yaml
