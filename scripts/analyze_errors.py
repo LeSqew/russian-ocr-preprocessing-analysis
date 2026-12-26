@@ -45,7 +45,8 @@ CASES = {
 
 
 def select(data, runs):
-    runs = runs[(runs.dataset == "YAT") | ((runs.dataset == "Peter") & (runs.split == "test"))]
+    runs = runs[((runs.dataset == "YAT") & runs.split.isin(["random","hard"])) |
+                ((runs.dataset == "Peter") & (runs.split == "test"))]
     base = runs[runs.method == "P00"].merge(
         data, on=["dataset", "sample_id"], validate="many_to_one")
     base["errors"] = base.false_negative_50 + base.false_positive_50
