@@ -64,8 +64,22 @@ python -m scripts.predict scans.zip --method auto --pages names.txt --resume --v
 
 ## Материалы
 
-`src/` — обработка, признаки, детектор и оценка; `scripts/` — команды; `tests/` — тесты; `data/manifests/` и `data/splits/` — перечни страниц; `results/` — сводки и графики. [Отчёт PDF](report/report.pdf) · [DOCX](report/report.docx) · [Инструкция по оформлению](REPORT.md) · [Статистика](results/datasets_statistics.csv) · [Все метрики](results/metrics.csv) · [Ошибки](results/error_analysis.csv).
+`src/` — обработка, признаки, детектор и оценка; `scripts/` — команды; `tests/` — тесты; `data/manifests/` и `data/splits/` — перечни страниц; `results/` — сводки и графики. [Отчёт PDF](report/report.pdf) · [DOCX](report/report.docx) · [Презентация](report/defense.pptx) · [Инструкция по оформлению](REPORT.md) · [Статистика](results/datasets_statistics.csv) · [Все метрики](results/metrics.csv) · [Ошибки](results/error_analysis.csv).
 
 Локальные примеры и контактные листы создаёт `python -m scripts.analyze_errors`. Ограничения прав на исходные сканы учтены исключением каталога `examples/` из Git. [Описание рисунков](FIGURES.md).
 
 ![Контроль на рукописях Digital Peter](results/figures/scores_Peter_test.png)
+
+### Почему выбор селектора оказался постоянным
+
+На тесте Peter лес предсказал преимущество P06 на всех 48 страницах. Из 144 обучающих страниц на 142 выбрана та же обработка. Модель слабо различает индивидуальные отклонения от среднего эффекта. На YAT 3 215 страниц выходят за диапазон train хотя бы по одному из 11 признаков; в том числе 1 301 — по ширине. Это ограничивает перенос, но не объясняет само по себе одинаковые решения на Peter. Воспроизведение: `python -m scripts.selector_diagnostics`. [Диапазоны признаков](results/selector_diagnostics.csv).
+
+### Публикация
+
+В поставке оставлены пустые персональные поля. Перед публичным размещением убедитесь, что в `report/team.yaml` и в документах по-прежнему нет приватных данных. Для нового репозитория после установки GitHub CLI:
+
+```bash
+gh auth login
+gh auth status
+gh repo create russian-ocr-preprocessing-analysis --public --source=. --remote=origin --push
+```

@@ -113,6 +113,7 @@ def main():
             call("robustness_test", *device)
         elif stage == "train":
             call("train")
+            call("selector_diagnostics")
         elif stage == "predict":
             call("predict", *device)
         elif stage == "evaluate":
@@ -122,6 +123,7 @@ def main():
             call("summarize")
         elif stage == "report":
             call("generate_report")
+            call("defense")
         with open("data/cache/timing.jsonl", "a", encoding="utf8") as f:
             f.write(
                 json.dumps(dict(stage=stage, debug=debug, seconds=time.perf_counter() - start)) + "\n"
