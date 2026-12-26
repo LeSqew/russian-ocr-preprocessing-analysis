@@ -1,4 +1,7 @@
 .venv/
+.repro/
+*.doc
+~$*
 __pycache__/
 .pytest_cache/
 data/raw/
