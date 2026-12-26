@@ -119,6 +119,7 @@ def main():
             call("evaluate")
             call("visualize")
             call("analyze_errors")
+            call("summarize")
         elif stage == "report":
             call("generate_report")
         with open("data/cache/timing.jsonl", "a", encoding="utf8") as f:
