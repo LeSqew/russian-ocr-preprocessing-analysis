@@ -67,6 +67,8 @@ def publish():
 240 Digital Peter, 60 School Notebooks RU, 200 фрагментов Russian OCR Small и 100 страниц
 Russian Old Orthography OCR. HWR200 и IDP-forms рассмотрены по публикациям.
 Отчёт: [DOCX](report/report.docx), [PDF](report/report.pdf). Методика и команды: [README](README.md).
+Защита: [PPTX](report/defense.pptx), [PDF](report/defense.pdf). Рабочий каталог `russian-ocr-preprocessing-analysis`.
+Репозиторий готов локально. GitHub CLI отсутствует, публичного URL нет. В team.yaml требуются данные команды и подтверждённый вклад.
 
 {rows}
 
@@ -86,6 +88,14 @@ Russian Old Orthography OCR. HWR200 и IDP-forms рассмотрены по п�
   оснований для сравнения F1 строк с Peter. Зависимости по группам не доказывают причинность.
 
 ### Воспроизведение
+
+Зафиксированный запуск: признаки внешних данных 25,91 с, YAT 217,02 с;
+сравнение Peter 174,56 с, YAT 209,97 с; искажения 150,09 с; обучение с экспортом 0,59 с;
+полная обработка 606,54 с с учётом 696 сохранённых результатов. Ошибок на YAT: 0.
+38 тестов пройдены. Из чистого кэша воспроизведено 100 сочетаний без расхождений по TP и F1.
+На YAT F1@75 вырос с 0,0966 до 0,1019, при IoU 0,50 интервал изменения F1 включает ноль.
+Методы: оригинал, серый, CLAHE, Оцу, адаптивный порог, медианный фильтр, резкость,
+выравнивание и две комбинации CLAHE. Визуальный разбор: [30 страниц](results/visual_review.md).
 
 {environment["os"]}, {environment["cpu"]}, {environment["ram_gib"]} ГиБ, {environment["gpu"]}.
 ONNX Runtime {environment["ort"]}, DirectML. Параметры и seed 42 в `configs/experiment.yaml`.
