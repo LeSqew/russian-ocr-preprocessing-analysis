@@ -75,6 +75,19 @@ def audit():
         + [cell.text for t in doc.tables for row in t.rows for cell in row.cells]
     )
     assert "YAT" in body and "Peter" in body and Path("report/report.pdf").stat().st_size > 10000
+    import pymupdf
+    from pptx import Presentation
+
+    slides = Presentation("report/defense.pptx").slides
+    assert len(slides) == 8
+    deck = " ".join(shape.text for slide in slides for shape in slide.shapes if shape.has_text_frame)
+    with pymupdf.open("report/report.pdf") as pdf:
+        assert 18 <= len(pdf) <= 25
+        pdf_text = " ".join(page.get_text() for page in pdf)
+    for r in metrics.query("split=='full' or (split=='test' and method in ['P00','P09'])").itertuples():
+        token = f"{r.f1_50:.3f}".replace(".", ",")
+        assert token in body and token in pdf_text, token
+        assert f"{r.f1_50:.4f}".replace(".", ",") in deck
     for path in ["README.md", "FINAL_SUMMARY.md"]:
         md = Path(path).read_text(encoding="utf8")
         for row in metrics.query(

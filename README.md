@@ -42,6 +42,7 @@ uv pip install -r requirements.txt
 python scripts/run_pipeline.py --stage download
 python scripts/run_pipeline.py --stage analyze
 python scripts/run_pipeline.py --stage experiments --smoke-test --limit 2
+python -m scripts.check_reproduction
 python scripts/run_pipeline.py --stage experiments
 python scripts/run_pipeline.py --stage robustness
 python -m scripts.train
