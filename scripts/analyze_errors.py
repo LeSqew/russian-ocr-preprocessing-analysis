@@ -4,12 +4,13 @@ from pathlib import Path
 import cv2
 import numpy as np
 import pandas as pd
+import shapely
 from matplotlib.font_manager import findfont
 from PIL import Image, ImageDraw, ImageFont
 
 from scripts.visualize import RESULTS, pages, read
 from src.core import Detector, cached, load_image, preprocess, references
-from src.evaluation import match
+from src.evaluation import match, _polygons
 
 OUT = Path("examples")
 GREEN, BLUE, RED, ORANGE = "#009344", "#005fff", "#e00021", "#ff9000"
@@ -194,15 +195,38 @@ def contacts(review, refs):
         canvas.save(OUT / f"yat_contact_{start//6+1:02}.png", dpi=(300, 300))
 
 
+def topology(ref, pred):
+    """Flag candidates for review; counts are deliberately independent of TP/FP/FN."""
+    a,b=_polygons(ref),_polygons(pred)
+    i,j=shapely.STRtree(b).query(a)
+    intersection=shapely.area(shapely.intersection(a[i],b[j]))
+    x,y=shapely.area(a)[i],shapely.area(b)[j]
+    good=(intersection>0)&(intersection>=.60*np.minimum(x,y))
+    pieces=i[good & (x>y)]
+    joined=j[good & (x<y)]
+    return dict(possible_splits=int((np.bincount(pieces)>=2).sum()),
+                possible_merges=int((np.bincount(joined)>=2).sum()),
+                isolated_predictions=len(b)-len(np.unique(j[intersection>0])),
+                isolated_references=len(a)-len(np.unique(i[intersection>0])))
+
+
 def main():
     OUT.mkdir(exist_ok=True)
-    selected, review = select(pages(), read(RESULTS / "runs.csv"))
+    runs=read(RESULTS / "runs.csv")
+    selected, review = select(pages(), runs)
     report = []
+    candidates=[]
     detector = None
     for dataset in ("YAT", "Peter", "other"):
         refs = references(dataset) if dataset != "other" else None
         if dataset == "YAT":
             contacts(review, refs)
+        if refs is not None:
+            part=runs[(runs.dataset==dataset)&runs.split.isin(["random","test"])
+                      &runs.method.isin(["P00","Fixed","P09"])]
+            for r in part.itertuples():
+                counts=topology(refs[r.sample_id],cached(r.sample_id,r.chosen)["polygons"])
+                candidates.append(dict(sample_id=r.sample_id,dataset=dataset,method=r.method,**counts))
         for case, row in selected:
             if (row.dataset if row.dataset in ("YAT", "Peter") else "other") != dataset:
                 continue
@@ -212,6 +236,7 @@ def main():
             report.append(example(len(report)+1, case, row, ref, detector))
         del refs
     pd.DataFrame(report).to_csv(RESULTS / "error_analysis.csv", index=False, encoding="utf-8-sig")
+    pd.DataFrame(candidates).to_csv(RESULTS / "overlap_diagnostics.csv",index=False)
     if len(review) < 30 or len(report) < 10:
         raise RuntimeError(f"Недостаточно примеров: {len(report)}; страниц YAT: {len(review)}")
 
