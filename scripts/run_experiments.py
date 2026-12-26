@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import logging
+from functools import lru_cache
 from collections import deque
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -87,12 +88,13 @@ def run(df, methods, device="auto", resume=True):
     detector = None
     sig = signature()
     errors = []
+    read = lru_cache(maxsize=2)(load_image)
 
     def jobs():
         for sid, q in df.iterrows():
             for method in methods:
                 key = hashlib.sha256(
-                    f"{sig}:{q.image_path}:{q.angle}:{q.skew_confidence}:{device}".encode()
+                    f"{sig}:{q.image_path}:{q.get('sha256','')}:{q.angle}:{q.skew_confidence}:{device}".encode()
                 ).hexdigest()
                 path = cache_path(sid, method)
                 if resume and path.exists() and cached(sid, method)["signature"] == key:
@@ -102,7 +104,7 @@ def run(df, methods, device="auto", resume=True):
     def prepare(job):
         sid, q, method, key = job
         try:
-            image = load_image(q.image_path)
+            image = read(q.image_path)
             start = perf_counter()
             view, m = preprocess(image, method, q)
             return (
@@ -119,7 +121,7 @@ def run(df, methods, device="auto", resume=True):
             )
         except Exception as exc:
             errors.append({"sample_id": sid, "method": method, "error": str(exc)})
-            logging.exception("Ошибка подготовки %s", sid)
+            logging.getLogger(__name__).exception("Ошибка подготовки %s", sid)
 
     def finish(out, shape, m, row, elapsed):
         t = perf_counter()
