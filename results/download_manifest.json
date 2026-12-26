@@ -1,0 +1,1898 @@
+[
+  {
+    "dataset": "YAT",
+    "repo_id": "konstantinkozhin/YAT-19",
+    "revision": "df85fc973923d82ee7fcddb76cccb6694a9c8a7a",
+    "filename": "images 1440/images 1.zip",
+    "url": "https://huggingface.co/datasets/konstantinkozhin/YAT-19/resolve/df85fc973923d82ee7fcddb76cccb6694a9c8a7a/images%201440/images%201.zip",
+    "local_path": "data/raw/YAT/images 1440/images 1.zip",
+    "size_bytes": 2461605598,
+    "sha256": "85c01d8773561351916321c95d0be32786af76e5ca664835e48b910bf810b3d3",
+    "downloaded_at": "2026-12-26T14:07:09.918948+00:00"
+  },
+  {
+    "dataset": "YAT",
+    "repo_id": "konstantinkozhin/YAT-19",
+    "revision": "df85fc973923d82ee7fcddb76cccb6694a9c8a7a",
+    "filename": "jsons/jsons 1.zip",
+    "url": "https://huggingface.co/datasets/konstantinkozhin/YAT-19/resolve/df85fc973923d82ee7fcddb76cccb6694a9c8a7a/jsons/jsons%201.zip",
+    "local_path": "data/raw/YAT/jsons/jsons 1.zip",
+    "size_bytes": 16130078,
+    "sha256": "0e70c57a8c6f5e15a23630c8c2e8f9c5d536e411aa83dfadd88b5cf26dab2e80",
+    "downloaded_at": "2026-12-26T13:57:41.648559+00:00"
+  },
+  {
+    "dataset": "YAT",
+    "repo_id": "konstantinkozhin/YAT-19",
+    "revision": "df85fc973923d82ee7fcddb76cccb6694a9c8a7a",
+    "filename": "metadata.csv",
+    "url": "https://huggingface.co/datasets/konstantinkozhin/YAT-19/resolve/df85fc973923d82ee7fcddb76cccb6694a9c8a7a/metadata.csv",
+    "local_path": "data/raw/YAT/metadata.csv",
+    "size_bytes": 12571075,
+    "sha256": "8cd845903155be343acd27bd6a94779ef0f9c5b99c13d3a8ce89571aa73dfe98",
+    "downloaded_at": "2026-12-26T13:57:39.929560+00:00"
+  },
+  {
+    "dataset": "Peter",
+    "source": "ai-forever/Peter",
+    "revision": "f7396bc0d39f208076d0d8af13b4644dc3bdd7f8",
+    "url": "https://huggingface.co/datasets/ai-forever/Peter/resolve/f7396bc0d39f208076d0d8af13b4644dc3bdd7f8/images.zip",
+    "path": "data/raw/external/Peter/images.zip",
+    "size_bytes": 982693094,
+    "sha256": "bd186a0e321669ccd14e1d43df0027d4b4eb4a448f0a9e0cac50de0175d54054"
+  },
+  {
+    "dataset": "Peter",
+    "source": "ai-forever/Peter",
+    "revision": "f7396bc0d39f208076d0d8af13b4644dc3bdd7f8",
+    "url": "https://huggingface.co/datasets/ai-forever/Peter/resolve/f7396bc0d39f208076d0d8af13b4644dc3bdd7f8/annotations_test.json",
+    "path": "data/raw/external/Peter/annotations_test.json",
+    "size_bytes": 980971,
+    "sha256": "d2604bcfb80a006ab82e9902f7b2afbc099e52619efbcaad296384b455c773ee"
+  },
+  {
+    "dataset": "Peter",
+    "source": "ai-forever/Peter",
+    "revision": "f7396bc0d39f208076d0d8af13b4644dc3bdd7f8",
+    "url": "https://huggingface.co/datasets/ai-forever/Peter/resolve/f7396bc0d39f208076d0d8af13b4644dc3bdd7f8/annotations_val.json",
+    "path": "data/raw/external/Peter/annotations_val.json",
+    "size_bytes": 1077715,
+    "sha256": "e6b0e41a47642207b0fac522d62f095e0d9730f3db50813a98d20175301d2523"
+  },
+  {
+    "dataset": "Peter",
+    "source": "ai-forever/Peter",
+    "revision": "f7396bc0d39f208076d0d8af13b4644dc3bdd7f8",
+    "url": "https://huggingface.co/datasets/ai-forever/Peter/resolve/f7396bc0d39f208076d0d8af13b4644dc3bdd7f8/annotations_train.json",
+    "path": "data/raw/external/Peter/annotations_train.json",
+    "size_bytes": 12430428,
+    "sha256": "1f8c046828890c99c04f8b1730528a5f67d4e0ab3b91928df5ad45892f28dae2"
+  },
+  {
+    "dataset": "Small",
+    "source": "Foximaz/russian_ocr_small",
+    "revision": "d07bcfb935743ca9c4fed09de4cdf1546fc40099",
+    "url": "https://huggingface.co/datasets/Foximaz/russian_ocr_small/resolve/d07bcfb935743ca9c4fed09de4cdf1546fc40099/handwriting/test-00000.parquet",
+    "path": "data/raw/external/Small/handwriting/test-00000.parquet",
+    "size_bytes": 42763440,
+    "sha256": "6d48f94107ca9af7692179f2006e17f14b3c3b767fd479edd69f3851c24d4d85"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/300_page_image_009.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/300_page_image_009.png",
+    "size_bytes": 449819,
+    "sha256": "7c17a489f061cf56e34ef340efcd55876836f6b296cc13156954019e6e768f4a"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/300_page_text_009.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/300_page_text_009.txt",
+    "size_bytes": 732,
+    "sha256": "3efcf89b83892ad10e39ff9d0b090603e12ffde4611f3f4d4268e5399411e575"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/301_page_image_010.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/301_page_image_010.png",
+    "size_bytes": 478830,
+    "sha256": "b7149813a9b25567182159f5d020074c35c3a5ddfb7a2c05bfbc7731a89f4099"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/301_page_text_010.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/301_page_text_010.txt",
+    "size_bytes": 1203,
+    "sha256": "073a6c88e7b0825ece297656ffd84de016870e288a988906286f8a364453fd68"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/302_page_image_011.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/302_page_image_011.png",
+    "size_bytes": 411172,
+    "sha256": "24397f933f17a1e935a7bbae05920c97a68da282d013e05a802ab44583d176d0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/302_page_text_011.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/302_page_text_011.txt",
+    "size_bytes": 1182,
+    "sha256": "5c4759ef0f7deab52c0b7c58893fa485404142dc6d3dfdfec77366e3f1f905ec"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/303_page_image_012.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/303_page_image_012.png",
+    "size_bytes": 445644,
+    "sha256": "2b4fdb8d49c7d6a8e0e52ae993920756ba9d84b06590a3b4727905d8815781e1"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/303_page_text_012.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/303_page_text_012.txt",
+    "size_bytes": 1181,
+    "sha256": "28082977a0960a3376f238c8db3333b7a4963850df9b8ae8a989be84c152568e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/304_page_image_013.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/304_page_image_013.png",
+    "size_bytes": 452729,
+    "sha256": "5b3df70a7296bef27c8e058c1d000303bc6c821f7fb6b325c86bac8a9f8e3b5c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/304_page_text_013.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/304_page_text_013.txt",
+    "size_bytes": 1140,
+    "sha256": "1a2a2b1a4efb52cf02b2d54bac68a0a66118cf22e947e57b5c2a3ee8350ab1ea"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/305_page_image_014.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/305_page_image_014.png",
+    "size_bytes": 403129,
+    "sha256": "d3047e412f51ac3e289730d329db47e51a551c6669353ae6af02a7a5ff16aa6b"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/305_page_text_014.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/305_page_text_014.txt",
+    "size_bytes": 1157,
+    "sha256": "d294d43cd3a0135183dd3dc3a0baa09d0a4a2ae60877ff361523300be77d4976"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/306_page_image_015.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/306_page_image_015.png",
+    "size_bytes": 406430,
+    "sha256": "735664f18b9182e809db55efb1a05e862bf9779bd706254c4362222227b95bda"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/306_page_text_015.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/306_page_text_015.txt",
+    "size_bytes": 1059,
+    "sha256": "8496e809f57d8da56e7dfa03a3795ea46935129c4f9689bd56633c51823aa7e0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/307_page_image_016.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/307_page_image_016.png",
+    "size_bytes": 370538,
+    "sha256": "577677846ec68326739239bee3ad587694c8fa6389694b58f229029f5925cc3d"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/307_page_text_016.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/307_page_text_016.txt",
+    "size_bytes": 854,
+    "sha256": "a5586029d37665cea527a6252031a39b8a4ac5bb57aa822912c1e0baec413563"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/308_page_image_017.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/308_page_image_017.png",
+    "size_bytes": 380104,
+    "sha256": "c2abaad39a9142825256c5905293759ad9257379419ffd409cb60aab23aa42dc"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/308_page_text_017.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/308_page_text_017.txt",
+    "size_bytes": 1030,
+    "sha256": "4c2fe89223c5f828c28eeb1d2c9aeeff2188e8275177a9be87cfcb23e39a0d0a"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/309_page_image_018.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/309_page_image_018.png",
+    "size_bytes": 402640,
+    "sha256": "4f71e00dd6e072a6238de32b1f05c1f6b87679a216b6e6e7170017bcfa0047b5"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/309_page_text_018.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/309_page_text_018.txt",
+    "size_bytes": 1094,
+    "sha256": "91c69c232e71f69fdf74918d3ae650b952c7298cee58aca2eb5a87a24a975580"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/310_page_image_019.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/310_page_image_019.png",
+    "size_bytes": 413919,
+    "sha256": "51caa2b67e473603f0f428f31e8a95a1cd1e31b2379994bcb52d13af0514ca83"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/310_page_text_019.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/310_page_text_019.txt",
+    "size_bytes": 1167,
+    "sha256": "119dde84113b548ce222f88ada6074fe2b6ed27acc1188d49b4b023c8ba5838d"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/311_page_image_020.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/311_page_image_020.png",
+    "size_bytes": 432070,
+    "sha256": "f09b60ba2749af1082f5a3d8e4dc3036023fe282e5f0a031dad937fcf798304b"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/311_page_text_020.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/311_page_text_020.txt",
+    "size_bytes": 1092,
+    "sha256": "61af0a669c837498f4645fa88c3f86f87166ef2b78e3ad435f69b58f2bf0defe"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/312_page_image_021.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/312_page_image_021.png",
+    "size_bytes": 443072,
+    "sha256": "63ca7456789af988a6c702258b08df8e2555cc94c4d696b5d34ef067553e6017"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/312_page_text_021.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/312_page_text_021.txt",
+    "size_bytes": 1155,
+    "sha256": "c4ccc9a4cd60bcce14730909e47c3bc844dc2aa768192f24c54d3bbc6edcf599"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/313_page_image_022.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/313_page_image_022.png",
+    "size_bytes": 435773,
+    "sha256": "9e4ee442af1f30f3a35f22f7f434d009fabd07abf6b8c9f91d25c8a9c2b2509f"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/313_page_text_022.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/313_page_text_022.txt",
+    "size_bytes": 1196,
+    "sha256": "7e9a0035fc7ab66d5c730bc86edaf816b440447b6519921ff869ef0e8e6f1e15"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/314_page_image_023.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/314_page_image_023.png",
+    "size_bytes": 420717,
+    "sha256": "c14dc9ccb3658518f5b59c8e0fbb5b81cd820953fc7cd0eac729d32ded23039e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/314_page_text_023.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/314_page_text_023.txt",
+    "size_bytes": 1269,
+    "sha256": "543c447252d1d37052df53d5de0e17a6faeca64450670eb155d758834f4b6dbd"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/315_page_image_024.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/315_page_image_024.png",
+    "size_bytes": 473998,
+    "sha256": "5d64004ed0c68b0f67e730e70986331530bf8194d6f90ae3304d15794911349e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/315_page_text_024.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/315_page_text_024.txt",
+    "size_bytes": 1173,
+    "sha256": "2e1f8bdadfd285f024ffb561f8d1fc4552fce7f213019970892290d867a167f5"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/316_page_image_025.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/316_page_image_025.png",
+    "size_bytes": 453850,
+    "sha256": "3f7e82c5f9882d27667af9f571d3184ae46eb33dc6bbdae5bb8a110a99b62647"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/316_page_text_025.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/316_page_text_025.txt",
+    "size_bytes": 1177,
+    "sha256": "6c3befe68233573a0320dac229947553858554b171f67f2a882e2fdfb4b43287"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/317_page_image_026.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/317_page_image_026.png",
+    "size_bytes": 417625,
+    "sha256": "5ee5cd59526b37d7420327cb7b1eb9900288621fa3ed074adfb90d8383538618"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/317_page_text_026.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/317_page_text_026.txt",
+    "size_bytes": 1085,
+    "sha256": "1a4216b8ea79a384fa07bcb1ca750dfcc32dbf8eacd4cea5dae7e6764fc37b67"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/318_page_image_027.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/318_page_image_027.png",
+    "size_bytes": 426389,
+    "sha256": "9be4e68893cb56d06a925ff854570e0c759ccdbd665e81945c8e6b09a6a4b9c9"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/318_page_text_027.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/318_page_text_027.txt",
+    "size_bytes": 1212,
+    "sha256": "0780c5a64f0f56a41550d6b55fdba56515324b28cb84ed61dc5ad4f29caa1b30"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/319_page_image_028.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/319_page_image_028.png",
+    "size_bytes": 468835,
+    "sha256": "3659d788a51a6e0f8ff87ee5a11970b54de2c11a2ec8ce6afe5dd116c066bab0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/319_page_text_028.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/319_page_text_028.txt",
+    "size_bytes": 1182,
+    "sha256": "e8f5d3a1bbafe9448fe674977e421c0135a83016c7963d86f95ab9deddf24040"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/320_page_image_001.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/320_page_image_001.png",
+    "size_bytes": 348696,
+    "sha256": "12608fd05f3d4015e9730e39b7d9f41b1d2f90202ac53802beca037f4f19966e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/320_page_text_001.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/320_page_text_001.txt",
+    "size_bytes": 2259,
+    "sha256": "58808846d5e23bee8b35ed6135ba7ee9aea1dbfe64bb7b12016fb908638c228b"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/321_page_image_002.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/321_page_image_002.png",
+    "size_bytes": 485713,
+    "sha256": "0ce38adb7b63209a1d3b21c505217a827c7004bc59819938c9e9e12902740124"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/321_page_text_002.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/321_page_text_002.txt",
+    "size_bytes": 3693,
+    "sha256": "f5f89cb542e162b8457e94a001c17ebaa96b630db2d5831e2623159af65454a4"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/322_page_image_003.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/322_page_image_003.png",
+    "size_bytes": 507147,
+    "sha256": "b703deb24168b0a6b4bcb401ff5ce174a4ac9b7c13fe65d8f2f07612dbbd26e6"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/322_page_text_003.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/322_page_text_003.txt",
+    "size_bytes": 3412,
+    "sha256": "88f510078629b47ab41bf9621125b1e899a3f175015fb4e6e227b0ec45e14170"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/323_page_image_004.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/323_page_image_004.png",
+    "size_bytes": 410617,
+    "sha256": "3797b2815525210367470a878ed525331a1223794896735177609d3c700f72b1"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/323_page_text_004.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/323_page_text_004.txt",
+    "size_bytes": 2906,
+    "sha256": "e5d01a249deb9a2f8477d9ded90f53d1a811a00f7e354e2b457f0aced65eaa88"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/324_page_image_005.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/324_page_image_005.png",
+    "size_bytes": 450725,
+    "sha256": "7ea29589ef8e51f8900c074e44b419f60ab09774edc48152035f32ae528c8f19"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/324_page_text_005.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/324_page_text_005.txt",
+    "size_bytes": 3461,
+    "sha256": "464e0a401de4478fce934a377e8e01a337218be6aada65f4c59a92de74b14a67"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/325_page_image_006.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/325_page_image_006.png",
+    "size_bytes": 391813,
+    "sha256": "85ed8b0e710b4ee7cc80831e91566b98a517bdca9b091ed28091fa3062426a45"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/325_page_text_006.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/325_page_text_006.txt",
+    "size_bytes": 2741,
+    "sha256": "fad8f267c42b0439eb8b63a05dc7da5c97445910b5afabafc6d201129918a7a0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/326_page_image_007.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/326_page_image_007.png",
+    "size_bytes": 383727,
+    "sha256": "9fafe26422e9618c79e223d20059736d7a7ee8430c8200954f9f391cf9df7eec"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/326_page_text_007.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/326_page_text_007.txt",
+    "size_bytes": 3103,
+    "sha256": "4bccab772d4e60896998c1abd741cbec96f0eddbcb461d6dab29efe1920eebc6"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/327_page_image_008.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/327_page_image_008.png",
+    "size_bytes": 460010,
+    "sha256": "a6f63d4c12a2942ea39340f1c077cf7697dd8e8f744003ba29f1daaf8bd3838e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/327_page_text_008.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/327_page_text_008.txt",
+    "size_bytes": 3334,
+    "sha256": "95a375f202f949f1fc40929ad80162db142ded5361fefb779590a58c5ecdf188"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/328_page_image_009.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/328_page_image_009.png",
+    "size_bytes": 404359,
+    "sha256": "ab64d75721a503d391898ca7c2d258f7622ac571aafa53acf25329282b9ce03b"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/328_page_text_009.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/328_page_text_009.txt",
+    "size_bytes": 2915,
+    "sha256": "a548ffbe0bdc6a6298ebb0f6ea52440cede1e6c80ebed32096b254a618cabbc0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/329_page_image_010.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/329_page_image_010.png",
+    "size_bytes": 465447,
+    "sha256": "40a2dbc906e73a47982abb5f2f5ee60f06d01c67e0d54b3025004176c06a8f75"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/329_page_text_010.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/329_page_text_010.txt",
+    "size_bytes": 3439,
+    "sha256": "56a86168c08633df31524b6ddcf9e89a2b91f9e09b28220b8bca7ee16fb2620a"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/330_page_image_011.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/330_page_image_011.png",
+    "size_bytes": 428195,
+    "sha256": "23345fbd2cababc7505c0eaf48f2e88b362b19bdb2a2ce9b026b3c4cd35b5858"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/330_page_text_011.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/330_page_text_011.txt",
+    "size_bytes": 3412,
+    "sha256": "b881d023fcc12b9a9783c6acd7ef2c78e103afec4cf3bb505154484e32f218a2"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/331_page_image_012.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/331_page_image_012.png",
+    "size_bytes": 444847,
+    "sha256": "732a60b85c61b99edc29ea8ea9323a9b8cfddad51b16adee9079525b4ccb4a85"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/331_page_text_012.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/331_page_text_012.txt",
+    "size_bytes": 3327,
+    "sha256": "d8dfab74b11938e939b5899b0be4265db22b967c0291c1e9dff4a80ab6d60437"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/332_page_image_013.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/332_page_image_013.png",
+    "size_bytes": 469553,
+    "sha256": "9582c7c7d6bec18e478d5a1aa05560c855987592ce649912367b9d133756b4f4"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/332_page_text_013.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/332_page_text_013.txt",
+    "size_bytes": 3279,
+    "sha256": "9222cbc6ed3b052487771b88b8525db9f18fb9324a5586e3d79239063cff2b0f"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/333_page_image_014.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/333_page_image_014.png",
+    "size_bytes": 420972,
+    "sha256": "67697e6853072ad876714f5e755159ed7e0fb134b1c9babe54011096a4e98728"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/333_page_text_014.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/333_page_text_014.txt",
+    "size_bytes": 3145,
+    "sha256": "a0d7f38ab35da71ce6abb3d99450a01d295997968e0bbf62aee09801ead25c96"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/334_page_image_015.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/334_page_image_015.png",
+    "size_bytes": 486044,
+    "sha256": "f6688e4f72b954e85f0ec17c6d3ae070fa968da4bf15b42b821172e20cd64f8a"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/334_page_text_015.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/334_page_text_015.txt",
+    "size_bytes": 3340,
+    "sha256": "cfb8dfdc2ae04c4b69f7d2afdd9243c979a7f923e9a83b24e8317466cf3e0eab"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/335_page_image_016.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/335_page_image_016.png",
+    "size_bytes": 399402,
+    "sha256": "0f715515089f5c59d831c9301c683711f0b65d7a3bac0e328a3cd697acea3d8f"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/335_page_text_016.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/335_page_text_016.txt",
+    "size_bytes": 2597,
+    "sha256": "d8480bf35cd13fa4323f7d874374dfd247fbdd64bbf22f1d955089e61ca35097"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/336_page_image_017.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/336_page_image_017.png",
+    "size_bytes": 404805,
+    "sha256": "4f952db221967268ee0763780441a01a75e0d7165bbb7057981c2f5d8abea952"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/336_page_text_017.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/336_page_text_017.txt",
+    "size_bytes": 3274,
+    "sha256": "927d8ae400341ec905020b7282c5aa89c743d1e4e4bce018f233cb11b8ba2732"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/337_page_image_018.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/337_page_image_018.png",
+    "size_bytes": 323032,
+    "sha256": "0e64d7d8128c67d3c2497742f5c232f62d16cfdae1f39e119b5b53f233e891d5"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/337_page_text_018.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/337_page_text_018.txt",
+    "size_bytes": 2544,
+    "sha256": "4abe1d1ad27c3562a642580e6cd62e9c70e8c67ac1c91b219ca90059d060c1a2"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/338_page_image_019.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/338_page_image_019.png",
+    "size_bytes": 381428,
+    "sha256": "ac52e209a14e3a65f4018b21a9375a683f8e3ad3575d8efd9f45428a8d1c8291"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/338_page_text_019.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/338_page_text_019.txt",
+    "size_bytes": 3033,
+    "sha256": "811e35372ebae736fbec18bc5dcdf7fc0b4c67fc8ec558a8458043d6d4401267"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/339_page_image_020.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/339_page_image_020.png",
+    "size_bytes": 431660,
+    "sha256": "18b9dac5836144f2278d19281c2fd8eea7082c8e4e3ecb2bf54020445781fd06"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/339_page_text_020.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/339_page_text_020.txt",
+    "size_bytes": 3335,
+    "sha256": "7987b05246fd185df12d4a5729009e0077dcfc12b0a3eedfb5193b3275ea5839"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/340_page_image_118.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/340_page_image_118.png",
+    "size_bytes": 294808,
+    "sha256": "0ec10edf550e366c88f9af7c5ba2340dd7bcaa51acf2c9e3c330419510a5a929"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/340_page_text_118.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/340_page_text_118.txt",
+    "size_bytes": 2012,
+    "sha256": "8b9711289088fe7ce6bd4581dbaf56a79ab064759b14264bf404869613ce6b16"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/341_page_image_119.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/341_page_image_119.png",
+    "size_bytes": 475591,
+    "sha256": "6ec29341f598a07eac304fbad32299c92a2be11b155257821f29420edf321a2c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/341_page_text_119.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/341_page_text_119.txt",
+    "size_bytes": 4100,
+    "sha256": "617d9d399e83990b678acbeae7bdd13fbd25adef1b719bf8f7dfb81cb7c133c5"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/342_page_image_120.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/342_page_image_120.png",
+    "size_bytes": 418045,
+    "sha256": "101409aa8fa9bc636e4fe5528e6dfa9b130b39eae92f159c905b96da1b05be0c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/342_page_text_120.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/342_page_text_120.txt",
+    "size_bytes": 3332,
+    "sha256": "23fc9f419a6f1670baa755800a7ff851624bdaacfba075a602a694576bd3f5e3"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/343_page_image_121.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/343_page_image_121.png",
+    "size_bytes": 466304,
+    "sha256": "133d85ec38b1dbfd32d001741291b51d7fcc259cb0b26a911f0c9b8a2157fbdd"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/343_page_text_121.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/343_page_text_121.txt",
+    "size_bytes": 3888,
+    "sha256": "2411ec3a7da7a24599d8c3787e18f990102727044456387a7b025e560f47597e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/344_page_image_122.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/344_page_image_122.png",
+    "size_bytes": 472161,
+    "sha256": "fc9d9fbbb4a63596407ef5a80a1699d48476393bc4ecd470cea020ecefb8fde8"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/344_page_text_122.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/344_page_text_122.txt",
+    "size_bytes": 3943,
+    "sha256": "ea720d52001073ffff919625427d023e887e005c278f207680620361334e2610"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/345_page_image_123.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/345_page_image_123.png",
+    "size_bytes": 447083,
+    "sha256": "6f622473983780a9ce786a1a7a77310d137be1b16e69dbe81ee5b7fd1bf94736"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/345_page_text_123.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/345_page_text_123.txt",
+    "size_bytes": 3733,
+    "sha256": "259bb4299d1da10257166e83c88f24ccfbfab4749378a3ff13a6877d1c8ed18b"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/346_page_image_124.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/346_page_image_124.png",
+    "size_bytes": 420889,
+    "sha256": "4588a9dd0ae0f13d3970cd931b1be62a949f4cf46784e03a2574e645bb431385"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/346_page_text_124.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/346_page_text_124.txt",
+    "size_bytes": 3491,
+    "sha256": "6cb4eefd5d5d23a19c2d179e2c4115e9aa94808766ab98564c1e89fcd1a24f9c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/347_page_image_125.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/347_page_image_125.png",
+    "size_bytes": 469187,
+    "sha256": "41cb3b8b3bf800ead86d5905ecd2928299dbe5ad18a5db4b9257e889ae8412a0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/347_page_text_125.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/347_page_text_125.txt",
+    "size_bytes": 3919,
+    "sha256": "16006aa3df5f68ed2372ba3429c36aac42118ff39d43a28662dbd4ae253ad549"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/348_page_image_126.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/348_page_image_126.png",
+    "size_bytes": 486235,
+    "sha256": "f99a6a0b3cfd9f132f7a6769e16d606057eac3f7f9b2f3fcb7aac41024409e45"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/348_page_text_126.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/348_page_text_126.txt",
+    "size_bytes": 4178,
+    "sha256": "17d74793ef4b263d0b7a20a8649097ddab1b899ab3bd2021349859ad7cd03238"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/349_page_image_127.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/349_page_image_127.png",
+    "size_bytes": 450386,
+    "sha256": "b6edd3b45cc808249c9fdf5cee8e9034deb7cb486eed1e9f36966a157f989ad7"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/349_page_text_127.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/349_page_text_127.txt",
+    "size_bytes": 3687,
+    "sha256": "f767e24fbca452d278bc83a30d1577bc89a21ded734c2a33180b24b529b86c71"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/350_page_image_128.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/350_page_image_128.png",
+    "size_bytes": 471053,
+    "sha256": "ecf2602844d7137a9a7c33ed8672dbfad873483b631b3937641a532ae977ab59"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/350_page_text_128.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/350_page_text_128.txt",
+    "size_bytes": 4000,
+    "sha256": "a1675b3dad18e8360399a3e2b50ffc224518292005278ffb0841e33f54cec283"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/351_page_image_129.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/351_page_image_129.png",
+    "size_bytes": 412184,
+    "sha256": "a96ccea7532606cf00b9a7871e801cb3f9025a7d01b9c60c2e631fab65f7ddbe"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/351_page_text_129.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/351_page_text_129.txt",
+    "size_bytes": 3353,
+    "sha256": "28050a04e8acc1f7fb3802897f9d5385b0d06e2967c88742097ee3faaee42fe3"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/352_page_image_130.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/352_page_image_130.png",
+    "size_bytes": 504173,
+    "sha256": "015fbb2b1142f40c4732b5131e88adcc1488bf363116eeafcd73c01339359cb6"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/352_page_text_130.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/352_page_text_130.txt",
+    "size_bytes": 4232,
+    "sha256": "e42605f288516b2f9ff97fc28332cd7c226ff595ab1703e5b8d51ab69a807a0f"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/353_page_image_131.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/353_page_image_131.png",
+    "size_bytes": 431718,
+    "sha256": "84888cf43e1fdffcd3557fafdd0f697d3822a2dcc8db975d5cba92cf3dbc13c7"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/353_page_text_131.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/353_page_text_131.txt",
+    "size_bytes": 3838,
+    "sha256": "535b070e06bc929a843094d043250c853a10701bdf5e8ac040c7269bf3494b4a"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/354_page_image_132.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/354_page_image_132.png",
+    "size_bytes": 492320,
+    "sha256": "c76470f0320f30435c02edc49987605a3f612e781654de4cb3850a6e794c6b9a"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/354_page_text_132.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/354_page_text_132.txt",
+    "size_bytes": 4567,
+    "sha256": "b0a5c674437b04e5f1023d9e9da7f44abf5b278330f2b00f696b128a30d569e8"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/355_page_image_133.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/355_page_image_133.png",
+    "size_bytes": 532937,
+    "sha256": "33d0570eec822942115f67c8d5d5a996caa84eec30e958e5b0f66ffa664a4707"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/355_page_text_133.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/355_page_text_133.txt",
+    "size_bytes": 4637,
+    "sha256": "c2ec1506080f22d36f177d1c632dbfa2a7570a169892ef59ff457bc1c9cc5865"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/356_page_image_134.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/356_page_image_134.png",
+    "size_bytes": 533828,
+    "sha256": "eb6178dedaf9e4894a4baf968853681564ff8433df582e623bc3ec9c14e8c344"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/356_page_text_134.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/356_page_text_134.txt",
+    "size_bytes": 4460,
+    "sha256": "ad39de97083916e489540d858fadf3dcd3f665c01a2ba23bfdfb54fef30a4390"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/357_page_image_135.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/357_page_image_135.png",
+    "size_bytes": 497524,
+    "sha256": "a323e2ab1842eb4335eaed5c38eb328039dcba11867511828bea4fa30c174f02"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/357_page_text_135.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/357_page_text_135.txt",
+    "size_bytes": 4508,
+    "sha256": "e750fd382c516ca91e2c5ab7f4abe2b9fcb395c31e62148bd3053a78ba9b80a3"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/358_page_image_136.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/358_page_image_136.png",
+    "size_bytes": 513851,
+    "sha256": "259c859ef20b791d8f14e8674fc2a942dd6ed322c4846ca42a7a6c69f66dcf85"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/358_page_text_136.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/358_page_text_136.txt",
+    "size_bytes": 4413,
+    "sha256": "40274951075a5ebe805f29fd6b5d7026ccae3bf229de92db3ad772882cb6f92b"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/359_page_image_137.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/359_page_image_137.png",
+    "size_bytes": 509993,
+    "sha256": "bf196fdccdef8aa0edfe1c5bb5bf070f72d87394a43ddbe8ac411671cdf72fab"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/359_page_text_137.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/359_page_text_137.txt",
+    "size_bytes": 4428,
+    "sha256": "083d2c4b6afbdfecebd91f4cc91b7aa914479e050700c5acf623192b5d32ca1e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/360_page_image_015.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/360_page_image_015.png",
+    "size_bytes": 257393,
+    "sha256": "c26026eceaf6c4bae6824d3a0c06fcd999946b7cda5b1bbde66571224aae3bca"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/360_page_text_015.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/360_page_text_015.txt",
+    "size_bytes": 2090,
+    "sha256": "bb103dfd59468353c0299a93715cf71fb52909d97a9debb63ff0af19755394ac"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/361_page_image_016.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/361_page_image_016.png",
+    "size_bytes": 416735,
+    "sha256": "b86385319e6cee0cc5c6510088d4fb811614232a43e9ced8697248d1bf34f158"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/361_page_text_016.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/361_page_text_016.txt",
+    "size_bytes": 4064,
+    "sha256": "d9d48322519a073a35216cb35f18481fa9e145fde1697ca4e9467148809bb7f6"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/362_page_image_017.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/362_page_image_017.png",
+    "size_bytes": 428198,
+    "sha256": "4054a83a3d0561921f242d01e991632509ce0ed1bb500fbe583aa6058d2dd707"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/362_page_text_017.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/362_page_text_017.txt",
+    "size_bytes": 4010,
+    "sha256": "def2fa2bfbc5e85471a46e942238464a0617a594c91d7673da5259096a96ce68"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/363_page_image_018.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/363_page_image_018.png",
+    "size_bytes": 389852,
+    "sha256": "5b6c1e7f65c043f940250147cd2f5dc89720b83ab5f4e7e8c1dbfe7094d73713"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/363_page_text_018.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/363_page_text_018.txt",
+    "size_bytes": 4068,
+    "sha256": "9d9c2b02dd1288428630ceceb85322c25150294dfed4c5da3b93406f949b6dff"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/364_page_image_019.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/364_page_image_019.png",
+    "size_bytes": 392233,
+    "sha256": "2915657b46a8d247800a8e821e78e2ca9b9b493c1153dba441c1cdbb9aa07e67"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/364_page_text_019.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/364_page_text_019.txt",
+    "size_bytes": 4065,
+    "sha256": "6c043e55b61da92d00c9da6c61a8157440c5210eadbb62f391287ddd634f4909"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/365_page_image_020.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/365_page_image_020.png",
+    "size_bytes": 417844,
+    "sha256": "e5470a95b80ebfb0be5e6ba5ef8bb2c8dd44a54a7acf7cf4031874e71d0d237d"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/365_page_text_020.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/365_page_text_020.txt",
+    "size_bytes": 4043,
+    "sha256": "6e914750e0d323dbcf05dd19e707e143bff769a65367ab8f6d3ff26beb2ac299"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/366_page_image_021.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/366_page_image_021.png",
+    "size_bytes": 394174,
+    "sha256": "0f5dc452b3e1fa980a73adbc78953edc934952bb5d4a1fc6595d028d8b547ed3"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/366_page_text_021.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/366_page_text_021.txt",
+    "size_bytes": 4082,
+    "sha256": "112bf26a850cdc206d5655c2dcf7261a1206fb25ac664461b27cdd3bb2d2b7c8"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/367_page_image_022.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/367_page_image_022.png",
+    "size_bytes": 394675,
+    "sha256": "8b131ed19abc3f361ad7b4053c4d5efd1e1218fa46db830a020fe0b97da184ea"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/367_page_text_022.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/367_page_text_022.txt",
+    "size_bytes": 4063,
+    "sha256": "7cbb8d82e481231d8de2aade49d365b3907667bcbf904aac3efb41627d77a59c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/368_page_image_023.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/368_page_image_023.png",
+    "size_bytes": 396855,
+    "sha256": "a926bed0eec7231e9d38689d6ac04d3fab8124d69838e4ad864b231cfe99000c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/368_page_text_023.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/368_page_text_023.txt",
+    "size_bytes": 4019,
+    "sha256": "15e5163bdd4b0127172adc450c8a537466ad3c77d14514cf67d047a95feba5d7"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/369_page_image_024.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/369_page_image_024.png",
+    "size_bytes": 394268,
+    "sha256": "5c6fd6ae365e86ec68ee82ba4ab37a877c170e96bdb72ce61f27a7260c08475f"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/369_page_text_024.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/369_page_text_024.txt",
+    "size_bytes": 3977,
+    "sha256": "8fed1025a8f5f24c6cd28a1488d96a39b518055aac5e5ab41139d05c62cd5343"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/370_page_image_025.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/370_page_image_025.png",
+    "size_bytes": 397132,
+    "sha256": "55dec4bba9cf11fb968d1c75d4eb1201397c9ae37ddcb10eacfaa8b374838d3e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/370_page_text_025.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/370_page_text_025.txt",
+    "size_bytes": 3865,
+    "sha256": "1e4efcd948ac7f3a51155ebb5ff06f48093951608fd6086e98fbc4a4d043760d"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/371_page_image_026.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/371_page_image_026.png",
+    "size_bytes": 375241,
+    "sha256": "aa3ecde7fdaae2f710db9730d416b290e67c65cc7128d09f978ea3040b9ce943"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/371_page_text_026.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/371_page_text_026.txt",
+    "size_bytes": 3782,
+    "sha256": "b2df9e63a9197bb15ba295ac91a289e1b79c2597288fcf50cfee2c8784cfa4df"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/372_page_image_027.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/372_page_image_027.png",
+    "size_bytes": 391566,
+    "sha256": "fe956e53f23258511dafad21bd3568e14e68e5ed23f31e75af2762ed2e24e6be"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/372_page_text_027.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/372_page_text_027.txt",
+    "size_bytes": 4122,
+    "sha256": "289c16188d82ad03fdf0db73c13666231e3553ef4765aa41a697dfad9e16363a"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/373_page_image_028.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/373_page_image_028.png",
+    "size_bytes": 400204,
+    "sha256": "d1234fb31047cd12bcbee914cd26bf9dbb41f012e9c78db32fd6464a784341cb"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/373_page_text_028.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/373_page_text_028.txt",
+    "size_bytes": 3968,
+    "sha256": "0d97ba6183c9a8885263311e0679ab403e65915273aca838d7ef8aeecb46a383"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/374_page_image_029.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/374_page_image_029.png",
+    "size_bytes": 411144,
+    "sha256": "a9beeaba1743c31a39ba4897aba7127fb4a55d34c5964f5128ab334777cd39dd"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/374_page_text_029.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/374_page_text_029.txt",
+    "size_bytes": 4038,
+    "sha256": "a64b447f8d26fd65ca75662cbabf85371695812829a64785aa9dca8e9a3ef1f9"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/375_page_image_030.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/375_page_image_030.png",
+    "size_bytes": 366317,
+    "sha256": "1c332df0517bdf28b056ff0b2a9040d46ef4a0cf3bc3c87fe728e291cf4b16d0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/375_page_text_030.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/375_page_text_030.txt",
+    "size_bytes": 3731,
+    "sha256": "6356bc92a3cbeee144121e9264430e00b9b9b244aea8c82203ded0b083639c1f"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/376_page_image_031.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/376_page_image_031.png",
+    "size_bytes": 396082,
+    "sha256": "2750b5b78abe0745ed6b70a4016a3c8812b18f7196f0d624f42d3a790944f6ed"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/376_page_text_031.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/376_page_text_031.txt",
+    "size_bytes": 3884,
+    "sha256": "7bb4ce2e7236643a8c35fc39c6401d6efad7e97ea00456536821ea7ca9741fb9"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/377_page_image_032.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/377_page_image_032.png",
+    "size_bytes": 434201,
+    "sha256": "11fe0214c79b4ec430df3d7f25245e1c5c23857a4ffe6baeef8d50b11f4c3f75"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/377_page_text_032.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/377_page_text_032.txt",
+    "size_bytes": 3876,
+    "sha256": "a164ab154955ff2e07f2f021cf77c4013dfb97fa9e5055706e14629cb3142b6d"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/378_page_image_033.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/378_page_image_033.png",
+    "size_bytes": 512879,
+    "sha256": "ebda0a8c2224a368bc289d04a17149912b9d11229b0b6ef9e2b45ec0d25043be"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/378_page_text_033.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/378_page_text_033.txt",
+    "size_bytes": 4112,
+    "sha256": "645c77100174499a3af88760ae0a35c82c7f955c529c7a74c8e7bc8103f6ff9e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/379_page_image_034.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/379_page_image_034.png",
+    "size_bytes": 571968,
+    "sha256": "ccd5688f85ee1118d01f9f503f01ddf5bacfd6e1fb9e72765be7fedfdfb6f8ad"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/379_page_text_034.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/379_page_text_034.txt",
+    "size_bytes": 3816,
+    "sha256": "6b5c87042f5d0fb5556cb33305bd17e483950eb4d338883119d7461aaee87283"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/380_page_image_001.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/380_page_image_001.png",
+    "size_bytes": 315281,
+    "sha256": "350b90f615b5a8cbfd1ed5d655f7faf44c40235e898cd837fecc181b7dbb58c8"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/380_page_text_001.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/380_page_text_001.txt",
+    "size_bytes": 2399,
+    "sha256": "1d40fa1d99e88396ccce8ed9d87fd692d8da5ab36c4b9365e4b7fbcb3124b180"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/381_page_image_002.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/381_page_image_002.png",
+    "size_bytes": 387589,
+    "sha256": "76b63f7874f283f527d813bb5d3f9a241c919cda55075e3ba85add7d35084d09"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/381_page_text_002.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/381_page_text_002.txt",
+    "size_bytes": 3491,
+    "sha256": "4ef46fcad6042f3f9f81d39615cb7c27f5263ad386a85fca24f30107b7df2cc4"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/382_page_image_003.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/382_page_image_003.png",
+    "size_bytes": 346823,
+    "sha256": "c745b5b3853fd7909322b9737cbb0a48f6256fec04a42aacb7c18c334acb599e"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/382_page_text_003.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/382_page_text_003.txt",
+    "size_bytes": 3388,
+    "sha256": "e42f1f6ba38f8f90f69ed8a52bc710eb2cf842fe0efe74c9a498c9663f3af5f5"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/383_page_image_004.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/383_page_image_004.png",
+    "size_bytes": 361031,
+    "sha256": "f245261972061edd65575cf6037d27cc527b6ab2af58ce547cea1701f3d59819"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/383_page_text_004.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/383_page_text_004.txt",
+    "size_bytes": 3336,
+    "sha256": "71d17928405b40f5ae2f3cbf4a3a0e0bc6c8e71f83d217d2e0e3eda921f37fdc"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/384_page_image_005.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/384_page_image_005.png",
+    "size_bytes": 358163,
+    "sha256": "dc82b20b102499f0161c71fa1c36c30cb951a6476e2701fe0fb7a55b42bdbb92"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/384_page_text_005.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/384_page_text_005.txt",
+    "size_bytes": 3306,
+    "sha256": "711031b1aef6fc5e0a687771ab0cb6c447191c619596ea19902731b0d84d7765"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/385_page_image_006.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/385_page_image_006.png",
+    "size_bytes": 393298,
+    "sha256": "0c46dea24797bc79cd31ea138288fc563197b094f65e1ffe56102a46d8db5447"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/385_page_text_006.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/385_page_text_006.txt",
+    "size_bytes": 3717,
+    "sha256": "d6e0f4c4694d092fe6476a96bf257e3c7394f9b1c7d8816388a3fc85afc571ec"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/386_page_image_007.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/386_page_image_007.png",
+    "size_bytes": 400100,
+    "sha256": "c99d25aa53bf6bc70126c881a1270dc64ab2763a3889535f4272de1cc3b6e6c7"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/386_page_text_007.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/386_page_text_007.txt",
+    "size_bytes": 4133,
+    "sha256": "56b136a92599203f81bd93764ed1e28ce7ca1bafee4d675edff97b51551816e0"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/387_page_image_008.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/387_page_image_008.png",
+    "size_bytes": 413366,
+    "sha256": "12e180d79098ba65e8158250955fbac074f7d5e8742f8f84d14dfa914889ee70"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/387_page_text_008.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/387_page_text_008.txt",
+    "size_bytes": 4212,
+    "sha256": "8044b7af334fe4c692e3930678b9fbd664f4af904d9937a9a5653369766c2ee7"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/388_page_image_009.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/388_page_image_009.png",
+    "size_bytes": 408221,
+    "sha256": "9762aad9d574f1f03c8a453a3d2599585be1382a1a19bd3fde838f8ad3ec11da"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/388_page_text_009.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/388_page_text_009.txt",
+    "size_bytes": 3615,
+    "sha256": "95c1addeeeb0ed1d9ee1cc773819278605a8b61b78293f1450118b549800971c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/389_page_image_010.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/389_page_image_010.png",
+    "size_bytes": 392199,
+    "sha256": "ee05a107961b823cdcd996abc3eaa7c0e29e42e72b31b0296854beb899444f74"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/389_page_text_010.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/389_page_text_010.txt",
+    "size_bytes": 3666,
+    "sha256": "a61c25ddf9d15eb44c8a8b3bbc104102f99ee250a6e78b92cacc85100f167a2c"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/390_page_image_011.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/390_page_image_011.png",
+    "size_bytes": 401416,
+    "sha256": "206d27fda6b8944a71e1813bd6eebba3ae8ef1597917c9c436a9c41447ec77eb"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/390_page_text_011.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/390_page_text_011.txt",
+    "size_bytes": 3602,
+    "sha256": "249a6f19dff30993ec61f3fcd0938b9a85588bd4e542b8844f982d2f4215a384"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/391_page_image_012.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/391_page_image_012.png",
+    "size_bytes": 326307,
+    "sha256": "bcb5c27ce2a8d89c7325b1572d4fe82cb8d52b748ea73f193b5734564ca08fd6"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/391_page_text_012.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/391_page_text_012.txt",
+    "size_bytes": 2904,
+    "sha256": "8ca8aff61e2ea18cc0c241dad1e44172c8077f04da4802e89b8e0257e222824f"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/392_page_image_013.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/392_page_image_013.png",
+    "size_bytes": 430197,
+    "sha256": "5fee95a7956134bbfa79f62e104c1fa6d34c2e47b3e8a06a356ea6e41dba4aac"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/392_page_text_013.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/392_page_text_013.txt",
+    "size_bytes": 3655,
+    "sha256": "f039bc863276c8059c6a9f1641bd94bc8f0c41526ab8b09bf90ac270cfc83c19"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/393_page_image_014.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/393_page_image_014.png",
+    "size_bytes": 374580,
+    "sha256": "4e80c3466c1f575f32da2a3bf409adde85b5cb00f1ee190698585064f9564a17"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/393_page_text_014.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/393_page_text_014.txt",
+    "size_bytes": 3193,
+    "sha256": "bdbc3c3ac079b9ebfa20cb55ee37d36b972a1cc43a8fee14ec860fea55744c82"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/394_page_image_015.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/394_page_image_015.png",
+    "size_bytes": 401652,
+    "sha256": "a4f204f8bce34982ced9001c92d3cefcc504c02eeee5549358cf6a93a79780fa"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/394_page_text_015.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/394_page_text_015.txt",
+    "size_bytes": 3388,
+    "sha256": "d42e8c2b0545bbe0dd0855bb88463277c99ef3e823f94c9743f0ebfd5abb8ee6"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/395_page_image_016.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/395_page_image_016.png",
+    "size_bytes": 386675,
+    "sha256": "8d109b6eb6047fec70c5513e31f426124de4841609f47c0cb9097416ad57ea63"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/395_page_text_016.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/395_page_text_016.txt",
+    "size_bytes": 3130,
+    "sha256": "e9ec2f9eeeaaa98e3ca514aaaa32ab73fe05297ea1d6a2d19a4381569a2bd057"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/396_page_image_017.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/396_page_image_017.png",
+    "size_bytes": 418660,
+    "sha256": "e2fbaf2e4c4334945e916e693108c161a1e51dfbc15f621e488f8058a6254354"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/396_page_text_017.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/396_page_text_017.txt",
+    "size_bytes": 5237,
+    "sha256": "497cbefe4c4e5430cfe4cb93683ddbcc3c8a50a419a597479ef2e4553a163026"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/397_page_image_018.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/397_page_image_018.png",
+    "size_bytes": 332108,
+    "sha256": "0389d3ed49e15ec9f6288f5e018605f5a45992f66ed61fc69f0cfc6cf3a2cbe5"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/397_page_text_018.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/397_page_text_018.txt",
+    "size_bytes": 3058,
+    "sha256": "30351a0483ed24613ed03ed350b11d21c757e69577b9241fea4e68381871a215"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/398_page_image_019.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/398_page_image_019.png",
+    "size_bytes": 352027,
+    "sha256": "9f7f801a3f8a5b7b3ce971fdfcb90501cad6aeb4109a2f36f9ec288f35491cc2"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/398_page_text_019.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/398_page_text_019.txt",
+    "size_bytes": 3268,
+    "sha256": "af732726f743766f85637adcbdbbc83e9be088c9806f94ddf64c83da60f153cc"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/399_page_image_020.png",
+    "path": "data/raw/external/Old/pages-img-plaintext/399_page_image_020.png",
+    "size_bytes": 354621,
+    "sha256": "e6f33034251646d49c63d537fa149c3eabb92b6016b4704aebaaf9a4a62edbe7"
+  },
+  {
+    "dataset": "Old",
+    "source": "nevmenandr/russian-old-orthography-ocr",
+    "revision": "6f60636b812a7f5b49cd0d2f1ff66e8c59031278",
+    "url": "https://huggingface.co/datasets/nevmenandr/russian-old-orthography-ocr/resolve/6f60636b812a7f5b49cd0d2f1ff66e8c59031278/pages-img-plaintext/399_page_text_020.txt",
+    "path": "data/raw/external/Old/pages-img-plaintext/399_page_text_020.txt",
+    "size_bytes": 3325,
+    "sha256": "8913c45a5a56f13910b1c68d81841621ca4b531b2e1ab444190f1bbc87d3075b"
+  },
+  {
+    "dataset": "School",
+    "source": "ai-forever/school_notebooks_RU",
+    "revision": "a10cd26104f054dc116a9dbc4a29c34b494eb9ae",
+    "url": "https://huggingface.co/datasets/ai-forever/school_notebooks_RU/resolve/a10cd26104f054dc116a9dbc4a29c34b494eb9ae/images.zip",
+    "path": "data/raw/external/School/images.zip",
+    "size_bytes": 2877174569,
+    "sha256": "1c9158f66c9d26412d1e1118dd3bc2d1f9eac1eacc3553b95567d7db65bdb9dc"
+  },
+  {
+    "dataset": "School",
+    "source": "ai-forever/school_notebooks_RU",
+    "revision": "a10cd26104f054dc116a9dbc4a29c34b494eb9ae",
+    "url": "https://huggingface.co/datasets/ai-forever/school_notebooks_RU/resolve/a10cd26104f054dc116a9dbc4a29c34b494eb9ae/annotations_test.json",
+    "path": "data/raw/external/School/annotations_test.json",
+    "size_bytes": 14388781,
+    "sha256": "5f79f099af410328ce563a424faac3c69170fcd42f89d9d0c65f02a3ffc46018"
+  }
+]

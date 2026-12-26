@@ -205,7 +205,7 @@ def analyze(root, selection):
         def process(row):
             return analyze_page(root, row, cache.get((row["dataset"], row["sample_id"])), stack)
 
-        for result in tqdm(pool.map(process, rows), total=len(rows), desc=selection):
+        for result in tqdm(pool.map(process, rows), total=len(rows), desc=selection, mininterval=15):
             page = result[0]
             groups[page["dataset"], page["annotation_type"]].append(result)
             pages.append(page)
