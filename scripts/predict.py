@@ -28,6 +28,10 @@ def predict_yat(device="auto", limit=None):
     table = pd.DataFrame(measure(df, methods))
     pages = pd.read_csv("results/yat19_image_quality.csv").set_index("sample_id").loc[df.index].copy()
     pages["chosen"] = fixed
+    policy = joblib.load(WEIGHTS)
+    start = perf_counter()
+    pages["ml_chosen"] = select(policy["model"].predict(pages[FEATURES]), policy["order"])
+    selection_ms = (perf_counter() - start) * 1000 / len(pages)
     pages["status"] = "ok"
     summary = {
         "pages": len(pages),
@@ -44,6 +48,23 @@ def predict_yat(device="auto", limit=None):
             for sid in part.index:
                 record = cached(sid, method)
                 f.write(json.dumps(record, separators=(",", ":")) + "\n")
+    # Reuse detections whenever the selector chooses one of the two complete runs.
+    parts = []
+    for method, group in pages.groupby("ml_chosen"):
+        if method in methods:
+            selected = table[(table.method == method) & table.sample_id.isin(group.index)].copy()
+        else:
+            run(df.loc[group.index], [method], device)
+            selected = pd.DataFrame(measure(df.loc[group.index], [method]))
+        parts.append(selected)
+    adaptive = pd.concat(parts, ignore_index=True)
+    adaptive["method"] = "P09"
+    adaptive["preprocessing_time_ms"] += selection_ms
+    assert len(adaptive) == adaptive.sample_id.nunique() == len(pages)
+    summary["adaptive"] = aggregate(adaptive)
+    summary["adaptive_methods"] = pages.ml_chosen.value_counts().to_dict()
+    summary["selection_ms_per_page"] = selection_ms
+    table = pd.concat([table, adaptive], ignore_index=True)
     pages.to_csv("results/yat19_page_results.csv")
     runs = pd.read_csv("results/runs.csv")
     pd.concat([runs[runs.split != "full"], table], ignore_index=True).to_csv(

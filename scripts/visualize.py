@@ -202,15 +202,20 @@ def other():
         fig, axes = grid(distortions.distortion.nunique())
         handles = {}
         styles = {name: (plt.cm.tab20(i % 20), "os^Dx"[i % 5])
-                  for i, name in enumerate(sorted(distortions.method.unique()))}
+                   for i, name in enumerate(sorted(distortions.method.unique()))}
+        units = {"blur": "σ, пикс.", "noise": "σ, уровни яркости", "rotation": "Поворот, °",
+                 "shadow": "Максимальное затемнение, доля", "brightness": "Прибавка, уровни яркости",
+                 "contrast": "Коэффициент", "jpeg": "Качество JPEG"}
         for ax, (name, group) in zip(axes, distortions.groupby("distortion")):
+            clean = group["clean_f1" if key=="f1_50" else "clean_recall"].iloc[0]
+            handles["Без искажений"] = ax.axhline(clean,ls="--",lw=1.1,color="0.35")
             for method, part in group.sort_values("level").groupby("method"):
                 color, marker = styles[method]
                 handles[method], = ax.plot(part.level, part[key], color=color, marker=marker)
-            ax.set(title=LABELS.get(name, name), xlabel="Интенсивность", ylabel=title,
-                   ylim=(-.03, 1.03))
+            ax.set(title=LABELS.get(name, name), xlabel=units.get(name,"Интенсивность"), ylabel=title,
+                   xticks=sorted(group.level.unique()),ylim=(-.01, max(clean,distortions[key].max())*1.15))
             ax.grid(alpha=.2)
-        fig.legend(handles.values(), handles.keys(), loc="outside lower center", ncol=5)
+        fig.legend(handles.values(), handles.keys(), loc="outside lower center", ncol=4)
         save(fig, "robustness_"+key, f"{title} при искажениях • IoU ≥ 0,50")
 
 

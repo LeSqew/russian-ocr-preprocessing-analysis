@@ -22,7 +22,7 @@ FIELDS = """experiment_id dataset sample_type annotation_source annotation_level
 preprocessing method model split pages reference_objects predicted_objects true_positive_50
 false_positive_50 false_negative_50 precision_50 recall_50 f1_50 precision_75 recall_75
 f1_75 mean_iou count_mae count_rmse delta_f1 preprocessing_time_ms inference_time_ms
-total_time_ms""".split()
+ total_time_ms true_positive_75 false_positive_75 false_negative_75 count_bias macro_f1_50 macro_f1_75""".split()
 
 
 def load(folder):
